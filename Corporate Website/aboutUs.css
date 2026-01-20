@@ -1,0 +1,126 @@
+/* style-about.css */
+
+/* 1. Tetapan Umum */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.8;
+    color: #2c3e50;
+    margin: 0;
+    padding: 0;
+    background-color: #fdfdfd;
+}
+/* 1. Tambah warna latar belakang pada Top Bar */
+.top-bar-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #2c3e50; /* Warna biru gelap */
+    border: none;
+}
+
+/* 2. Selaraskan jarak dan buang border */
+.top-bar-item {
+    padding: 12px 30px; 
+    text-align: center;
+    border: none !important;
+}
+
+/* 3. Warna teks putih supaya jelas */
+.top-bar-item a {
+    text-decoration: none;
+    color: #ffffff; 
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+/* 4. Kesan hover */
+.top-bar-item a:hover {
+    color: #e67e22; 
+}
+
+/* 5. Papar warna asal ikon */
+.top-bar-item img {
+    vertical-align: middle;
+    /* Baris filter di bawah telah dibuang supaya gambar ikut warna asal */
+}
+
+/* 3. Gaya Gambar (Garis & Bayang) */
+img {
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    max-width: 100%;
+    height: auto;
+}
+
+img:hover {
+    transform: scale(1.02); /* Kesan 'zoom' sikit bila mouse lalu */
+}
+
+/* 4. Kotak Visi & Misi */
+.vision-mission-table {
+    margin-top: 40px;
+    border: none !important;
+    background: #ffffff;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.05);
+}
+
+.vision-mission-table td {
+    padding: 40px !important;
+    border: 1px solid #eee !important;
+}
+
+.vision-mission-table h3 {
+    color: #e67e22;
+    border-left: 5px solid #e67e22;
+    padding-left: 15px;
+}
+
+/* 5. Senarai Objektif */
+ol, ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* 6. Bahagian Carta Organisasi */
+.org-chart-section {
+    background-color: #f4f7f6;
+    padding: 60px 20px !important;
+    border-radius: 20px;
+    margin: 40px 5%;
+}
+
+/* 7. Footer Versi Gelap */
+footer {
+    background-color: #1a252f;
+    color: #ecf0f1;
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+footer a {
+    color: #e67e22;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* 8. Navigasi Link */
+nav a {
+    text-decoration: none;
+    color: #34495e;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    color: #e67e22;
+}

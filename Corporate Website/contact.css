@@ -1,0 +1,123 @@
+/* style.css */
+
+/* 1. Tetapan Asas */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 2. Top Bar (Email, Contact, Lokasi) - Seperti Lakaran */
+.top-bar-table {
+    width: 100%;
+    background-color: #2c3e50; /* Warna gelap profesional */
+    color: white;
+    padding: 10px 5%;
+    font-size: 14px;
+    border-collapse: collapse;
+}
+
+.top-bar-table td {
+    padding: 10px;
+    border-right: 1px solid #34495e; /* Garisan pemisah halus */
+}
+
+.top-bar-table td:last-child {
+    border-right: none;
+}
+
+.top-bar-table a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 3. Navigation Menu - Seperti Lakaran */
+.nav-container {
+    padding: 20px 5%;
+    background-color: white;
+}
+
+.logo-box {
+    border: 2px solid #e67e22; /* Kotak oren untuk logo */
+    padding: 10px 20px;
+    font-weight: bold;
+    display: inline-block;
+    color: #e67e22;
+    text-decoration: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+nav b a {
+    color: #e67e22; /* Warna oren untuk menu aktif */
+}
+
+.contact-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.contact-item {
+    display: flex;
+    justify-content: space-between; /* Menolak logo ke hujung kanan */
+    align-items: center;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: #333;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    background-color: #f0f0f0;
+    border-color: #e67e22; /* Warna oren tema anda */
+    transform: translateX(10px); /* Kesan bergerak sedikit ke kanan */
+}
+
+.contact-text h3 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.contact-text p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.contact-text span {
+    font-weight: bold;
+    color: #e67e22;
+}
+
+.contact-logo {
+    width: 40px; /* Saiz logo di sebelah kanan */
+    height: 40px;
+    object-fit: contain;
+}
+/* 7. Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+}

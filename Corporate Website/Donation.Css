@@ -1,0 +1,82 @@
+/* style.css */
+
+/* 1. Tetapan Asas */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fdfdfd;
+}
+
+
+/* 1. Tambah warna latar belakang pada Top Bar */
+.top-bar-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #2c3e50; /* Warna biru gelap */
+    border: none;
+}
+
+/* 2. Selaraskan jarak dan buang border */
+.top-bar-item {
+    padding: 12px 30px; 
+    text-align: center;
+    border: none !important;
+}
+
+/* 3. Warna teks putih supaya jelas */
+.top-bar-item a {
+    text-decoration: none;
+    color: #ffffff; 
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+/* 4. Kesan hover */
+.top-bar-item a:hover {
+    color: #e67e22; 
+}
+
+/* 5. Papar warna asal ikon */
+.top-bar-item img {
+    vertical-align: middle;
+    /* Baris filter di bawah telah dibuang supaya gambar ikut warna asal */
+}
+}
+
+/* 3. Navigation Menu */
+.nav-container {
+    padding: 20px 5%;
+    background-color: white;
+}
+
+.logo-box {
+    border: 2px solid #e67e22;
+    padding: 10px 20px;
+    font-weight: bold;
+    display: inline-block;
+    color: #e67e22;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #e67e22;
+}
+
+/* Gaya untuk menu yang sedang aktif (bila guna tag <b>) */
+nav b a {
+    color: #e67e22;
+    border-bottom: 2px solid #e67e22;
+}
